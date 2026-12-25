@@ -1,6 +1,6 @@
 # AgentGid Skills
 
-**Find an Agent Skill for your task, and see what is in it before you install it.**
+**Find an Agent Skill for your task, see what is in it, and install it or use it once.**
 
 ![Example. You ask: what is in vercel-react-best-practices? Your agent answers from the AgentGid catalog. Publisher: vercel-labs, the official pack of Vercel. Same name: in 9 other packs, this one has the most installs. Similar text: in 6 other packs, nearly word for word. Keys: none named in its files. Addresses: none in its commands. Scripts: none. Size: 1,702 tokens. License: MIT. Read on December 24, 2026 at commit 18e8440. Then it asks: shall I install it in this project?](assets/check.svg)
 
@@ -27,6 +27,10 @@ I'm about to run `npx skills add mattpocock/skills --skill grill-me`. What is in
 ```
 
 ```text
+Use some good skill to write release notes here, just this once. Don't install anything.
+```
+
+```text
 Review the skills I already have installed.
 ```
 
@@ -42,6 +46,21 @@ Which SEO skills are the most installed right now?
 | [`agentgid-check-skill`](skills/agentgid-check-skill/SKILL.md) | **Checks.** Looks up who publishes a skill and who else has the same name or text, reads the skill's own files, reports the keys, network addresses and scripts they name |
 
 Your agent installs, updates or removes nothing until you say yes.
+
+## Use a skill once
+
+You can use a published skill for one task and install nothing. Name the skill, or let your agent find one. The two skills tell it to:
+
+1. Check the skill, then read its files from GitHub at the commit that was checked, in a temporary folder.
+2. Do your task by it, and ask you before it runs the skill's scripts, installs a package, uses a key, commits or deletes anything. Your words and your project's rules come first.
+3. Leave out a step that changes settings, sends your files somewhere or hides something from you, and show you that line.
+4. Delete the folder and say what came from the skill. The end of a real answer:
+
+```text
+Used once, not installed: phuryn/pm-skills@release-notes at commit 9af7bfd (MIT). Its files name: no key, no address in its commands, no scripts.
+From the skill: the grouping by type of change, the short plain-language entries and the "Action required" line.
+Keep it: npx skills add phuryn/pm-skills --skill release-notes   About it: https://agentgid.com/skills/phuryn/pm-skills/
+```
 
 ## Why check first
 
@@ -106,7 +125,7 @@ curl "https://agentgid.com/app/api/skills.md?check=obra/superpowers@using-superp
 ## What leaves your machine
 
 - To `agentgid.com`: a short English search phrase with filters such as agent, license and size, or a list of public `owner/repo@skill` names. When you review installed skills, the commit from your lock file goes with the name.
-- To GitHub: requests for public repositories and files when your agent finds or checks a skill.
+- To GitHub: requests for public repositories and files when your agent finds, checks or uses a skill.
 - To npm and skills.sh: only for the wider search, `npx skills find`. Your agent asks before it runs this the first time, unless you asked for it yourself.
 
 Both skills tell your agent to keep secrets, private code and private repository names out of these requests.

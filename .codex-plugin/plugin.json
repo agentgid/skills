@@ -1,7 +1,7 @@
 {
   "name": "agentgid-skills",
-  "version": "1.0.0",
-  "description": "Find an Agent Skill for your task, and see what is in it before you install it: who publishes it, who else has the same text, and which keys, addresses and scripts its files name.",
+  "version": "1.1.0",
+  "description": "Find an Agent Skill for your task, see who publishes it, who else has the same text and which keys, addresses and scripts its files name, then install it or use it just once.",
   "author": {
     "name": "AgentGid",
     "url": "https://agentgid.com"
@@ -18,13 +18,14 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "AgentGid Skills",
-    "shortDescription": "Find an Agent Skill and see what is in it before you install it.",
-    "longDescription": "Find an Agent Skill for your task, and see what is in it before you install it: who publishes it, who else has the same text, and which keys, addresses and scripts its files name.",
+    "shortDescription": "Find an Agent Skill, see what is in it, use it once or install it.",
+    "longDescription": "Find an Agent Skill for your task, see who publishes it, who else has the same text and which keys, addresses and scripts its files name, then install it or use it just once.",
     "category": "Productivity",
     "developerName": "AgentGid",
     "websiteUrl": "https://agentgid.com/agent-skill/",
     "defaultPrompt": [
       "Find a skill for Playwright tests that needs no API key.",
+      "Use some good skill to write release notes here, just this once.",
       "Review the skills I already have installed."
     ],
     "logo": "./.codex-plugin/logo.png"

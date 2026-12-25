@@ -4,12 +4,12 @@
     "name": "AgentGid",
     "url": "https://agentgid.com"
   },
-  "description": "Find an Agent Skill and see what is in it before you install it.",
+  "description": "Find an Agent Skill, see what is in it, use it once or install it.",
   "plugins": [
     {
       "name": "agentgid-skills",
       "source": "./",
-      "description": "Find an Agent Skill and see what is in it before you install it.",
+      "description": "Find an Agent Skill, see what is in it, use it once or install it.",
       "license": "MIT",
       "keywords": [
         "agent-skills",
