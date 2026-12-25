@@ -1,0 +1,14 @@
+name: A skill pack is missing
+description: A public repository with Agent Skills that the catalog does not have
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What are its skills for?

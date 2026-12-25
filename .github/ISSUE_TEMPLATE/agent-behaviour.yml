@@ -1,0 +1,22 @@
+name: My agent did not do what I expected
+description: The skill did not start, or the answer was not useful
+body:
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask, word for word?
+      description: Leave out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What did the agent do or answer?
+      description: Issues are public. Take out secrets, private code and private repository names.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: Claude Code, Codex, Cursor and the like

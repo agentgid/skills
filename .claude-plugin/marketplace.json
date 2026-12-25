@@ -1,0 +1,22 @@
+{
+  "name": "agentgid-skills",
+  "owner": {
+    "name": "AgentGid",
+    "url": "https://agentgid.com"
+  },
+  "description": "Find an Agent Skill and see what is in it before you install it.",
+  "plugins": [
+    {
+      "name": "agentgid-skills",
+      "source": "./",
+      "description": "Find an Agent Skill and see what is in it before you install it.",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "skills",
+        "catalog",
+        "mcp"
+      ]
+    }
+  ]
+}

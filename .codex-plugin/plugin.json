@@ -1,0 +1,32 @@
+{
+  "name": "agentgid-skills",
+  "version": "1.0.0",
+  "description": "Find an Agent Skill for your task, and see what is in it before you install it: who publishes it, who else has the same text, and which keys, addresses and scripts its files name.",
+  "author": {
+    "name": "AgentGid",
+    "url": "https://agentgid.com"
+  },
+  "homepage": "https://agentgid.com/agent-skill/",
+  "repository": "https://github.com/agentgid/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "catalog",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AgentGid Skills",
+    "shortDescription": "Find an Agent Skill and see what is in it before you install it.",
+    "longDescription": "Find an Agent Skill for your task, and see what is in it before you install it: who publishes it, who else has the same text, and which keys, addresses and scripts its files name.",
+    "category": "Productivity",
+    "developerName": "AgentGid",
+    "websiteUrl": "https://agentgid.com/agent-skill/",
+    "defaultPrompt": [
+      "Find a skill for Playwright tests that needs no API key.",
+      "Review the skills I already have installed."
+    ],
+    "logo": "./.codex-plugin/logo.png"
+  }
+}

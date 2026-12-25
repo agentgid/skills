@@ -1,0 +1,17 @@
+name: A fact is wrong or out of date
+description: What the catalog says about a skill or a pack does not match its files
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill or pack
+      placeholder: owner/repo@skill
+    validations:
+      required: true
+  - type: textarea
+    id: fact
+    attributes:
+      label: What does it say, and what is right?
+      description: A link to the file or page that shows it helps the most.
+    validations:
+      required: true

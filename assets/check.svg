@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" width="800" height="476" role="img" aria-labelledby="t"><title id="t">Example: what the AgentGid catalog said about one skill</title><style>
+    text { font: 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0b0b0b }
+    .q { font-size: 21px; font-weight: 600 }
+    .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 19px; font-weight: 600 }
+    .k, .m { fill: #6b6a65 } .m { font-size: 15px } .b { font-weight: 600 }
+    .card { fill: #fcfcfb; stroke: #d9d7ce } .you { fill: #e9f1fb } .line { stroke: #e1e0d9 } .ink { fill: #0b0b0b } .acc { fill: #2672cd } .paper { fill: #fcfcfb }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #fff } .k, .m { fill: #a3a29b } .card { fill: #1a1a19; stroke: #383835 } .you { fill: #17283b } .line { stroke: #2c2c2a }
+      .ink { fill: #fff } .acc { fill: #3987e5 } .paper { fill: #1a1a19 }
+    }
+  </style>
+  <rect x="1" y="1" width="798" height="474" rx="14" class="card"/>
+  <rect x="24" y="24" width="752" height="58" rx="10" class="you"/>
+  <text x="44" y="60" class="q">What is in <tspan class="code">vercel-react-best-practices</tspan>?</text>
+  <g transform="translate(32 104) scale(1.1)"><rect width="24" height="24" rx="6" class="ink"/><path d="M18.4 5.6 14.1 14.1 9.9 9.9Z" class="acc"/><path d="M5.6 18.4 9.9 9.9 14.1 14.1Z" class="paper"/><circle cx="12" cy="12" r="1.25" class="ink"/></g>
+  <text x="70" y="123" class="b">AgentGid catalog</text><text x="768" y="123" class="m" text-anchor="end">read December 24, 2026 at commit 18e8440</text>
+  <path d="M32 146H768" class="line"/><text x="32" y="171" class="k">Publisher</text><text x="196" y="171"><tspan class="b">vercel-labs</tspan><tspan class="k">, official pack of Vercel</tspan></text>
+  <path d="M32 184H768" class="line"/><text x="32" y="209" class="k">Same name</text><text x="196" y="209"><tspan class="b">in 9 other packs</tspan><tspan class="k">, this one has the most installs</tspan></text>
+  <path d="M32 222H768" class="line"/><text x="32" y="247" class="k">Similar text</text><text x="196" y="247"><tspan class="b">in 6 other packs</tspan><tspan class="k">, nearly word for word</tspan></text>
+  <path d="M32 260H768" class="line"/><text x="32" y="285" class="k">Keys</text><text x="196" y="285"><tspan class="b">none named in its files</tspan></text>
+  <path d="M32 298H768" class="line"/><text x="32" y="323" class="k">Addresses</text><text x="196" y="323"><tspan class="b">none in its commands</tspan></text>
+  <path d="M32 336H768" class="line"/><text x="32" y="361" class="k">Scripts</text><text x="196" y="361"><tspan class="b">none</tspan></text>
+  <path d="M32 374H768" class="line"/><text x="32" y="399" class="k">Size, license</text><text x="196" y="399"><tspan class="b">1,702 tokens</tspan><tspan class="k">, MIT</tspan></text>
+  <path d="M32 412H768" class="line"/><text x="32" y="450" class="q">Shall I install it in this project?</text></svg>

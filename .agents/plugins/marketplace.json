@@ -1,0 +1,17 @@
+{
+  "name": "agentgid-skills",
+  "plugins": [
+    {
+      "name": "agentgid-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
